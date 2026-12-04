@@ -1,3 +1,6 @@
+
+
+
 -- Resume Style Settings Table Migration
 -- Stores the user's active resume design / template preferences.
 
